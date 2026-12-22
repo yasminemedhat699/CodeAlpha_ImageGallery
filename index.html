@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumen Gallery — CodeAlpha Image Gallery</title>
+<meta name="description" content="A responsive image gallery with category filters, hover effects and a keyboard-friendly lightbox. Built with HTML, CSS and JavaScript.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">CodeAlpha · Front-End Internship</p>
+  <h1>Lumen <span>Gallery</span></h1>
+  <p class="sub">A responsive gallery with category filters, hover effects and a lightbox.
+     Every artwork below is generated in pure CSS/SVG — no external images, so it never breaks.</p>
+  <nav class="filters" aria-label="Filter gallery by category">
+    <button class="filter active" data-filter="all">All</button>
+    <button class="filter" data-filter="nature">Nature</button>
+    <button class="filter" data-filter="city">City</button>
+    <button class="filter" data-filter="abstract">Abstract</button>
+    <button class="filter" data-filter="space">Space</button>
+  </nav>
+</header>
+
+<main>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No images in this category yet.</p>
+</main>
+
+<footer>
+  <p>Built by Yasmine Medhat Gouda · HTML · CSS · JavaScript</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close viewer">&times;</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">&#10094;</button>
+  <figure class="lb-stage">
+    <div class="lb-art" id="lbArt"></div>
+    <figcaption>
+      <strong id="lbTitle"></strong>
+      <span id="lbMeta"></span>
+    </figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">&#10095;</button>
+  <p class="lb-counter" id="lbCounter"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
